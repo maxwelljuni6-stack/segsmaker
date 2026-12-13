@@ -108,7 +108,7 @@ UID = {
     },
 
     'Forge-Classic': {
-        'repo': '-b classic https://github.com/Haoming02/sd-webui-forge-classic Forge-Classic',
+        'repo': '-b classic https://github.com/maxwelljuni6-stack/sd-webui-forge-classic Forge-Neo',
         'branch': 'classic',
 
         'sym': lambda M: ['rm -rf ' + ' '.join(str(M / t) for _, t in LINKS['Forge-Classic'])],
@@ -122,7 +122,7 @@ UID = {
     },
 
     'Forge-Neo': {
-        'repo': '-b neo https://github.com/Haoming02/sd-webui-forge-classic Forge-Neo',
+        'repo': '-b neo https://github.com/maxwelljuni6-stack/sd-webui-forge-classic Forge-Neo',
         'branch': 'neo',
 
         'py': PY['FN'],
